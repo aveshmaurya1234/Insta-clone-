@@ -1,0 +1,15 @@
+body{
+  padding-bottom: 50px;
+}
+a {
+  color: #00B7FF;
+}
+
+.story::-webkit-scrollbar{
+  display: none;
+}
+
+a:focus {
+  outline: none !important;
+}
+
